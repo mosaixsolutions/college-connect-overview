@@ -4,7 +4,9 @@
 
 Independent personal project. Built with Claude. In development since March 2026, and live in an invite-only pre-launch, starting with football.
 
-> This page is an overview. The code is private. Every college and student shown here is made up.
+> This page is an overview. The code is private. Every student shown is made up. The first picture shows real colleges as examples; the second uses made-up ones.
+>
+> College Connect is independent and not affiliated with or endorsed by any college shown.
 
 ![A student's college list with fit, admission chance, cost, deadline and progress for each school](images/schools.png)
 
@@ -84,7 +86,7 @@ React, TypeScript, Node.js and PostgreSQL on AWS. Tests run before every release
 
 ## Rights
 
-Copyright © 2026 the author. All rights reserved. See [LICENSE](LICENSE).
+Copyright © 2026 the author. All rights reserved. See [LICENSE](LICENSE). College names and logos are trademarks of their owners.
 
 This page is shared for viewing only. No permission is given to copy or adapt its text or images, to reproduce the product's design from it, or to use it to train AI models.
 
