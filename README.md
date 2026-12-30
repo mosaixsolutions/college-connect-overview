@@ -8,7 +8,7 @@ Independent personal project. Built with Claude. In development since March 2026
 >
 > College Connect is independent and not affiliated with or endorsed by any college shown.
 
-![A student's college list with fit, admission chance, cost, deadline and progress for each school](images/schools.png)
+![A student's college list with fit, admission chance, cost, deadline and progress for each school](images/college-list.png)
 
 ## At a glance
 
